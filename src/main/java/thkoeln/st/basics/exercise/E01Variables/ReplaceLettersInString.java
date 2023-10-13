@@ -6,6 +6,12 @@ public class ReplaceLettersInString {
     // should  be case-sensitive!
     // Hint: Use the method string.replace
     public static String replaceLettersInString(String string1) {
-        throw new UnsupportedOperationException();
+        string1.replace("A","B");
+        string1.replace("B","C");
+
+        string1.replace("a","b");
+        string1.replace("b","c");
+        return string1;
+        //throw new UnsupportedOperationException();
     }
 }

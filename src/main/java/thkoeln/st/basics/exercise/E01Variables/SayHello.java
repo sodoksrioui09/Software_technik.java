@@ -4,6 +4,7 @@ public class SayHello {
 
     // TODO return a string which contains 'Hello'
     public static String sayHello() {
-        throw new UnsupportedOperationException();
+        return "Hello";
+       // throw new UnsupportedOperationException();
     }
 }
