@@ -9,7 +9,17 @@ public class GetCenterCharacter {
      *   hint: Use string.substring(int from, int to) to cut a string out of a string
      */
     public static String getCenterCharacter(String string) {
-        throw new UnsupportedOperationException();
+
+        int length= string.length();
+        int mid= length/2;
+        boolean odd=(length %2)==0;
+        if (odd){
+            return string.substring(mid-1,mid+1);
+
+        }
+        return string.substring(mid,mid+1);
+
+        //throw new UnsupportedOperationException();
     }
 
 }

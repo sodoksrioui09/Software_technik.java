@@ -11,6 +11,24 @@ public class FiboSequence {
      * Source: https://code-exercises.com/programming/medium/9/fibonacci-number
      */
     public static int fiboSequence(int n) {
-        throw new UnsupportedOperationException();
+        int count =1;
+        int s0=0;
+        int s1=1;
+        int s2=0;
+        if (n==0)return 0;
+        else if (n==1) {
+            return 1;
+        }else {
+            while (n > count) {
+
+                s2 = s1 + s0;
+                s0 = s1;
+                s1 = s2;
+                count++;
+
+            }
+            return s2;
+        }
+        //throw new UnsupportedOperationException();
     }
 }

@@ -4,6 +4,8 @@ public class MathPow {
 
     //TODO calculate a to the power of b
     public static int mathPow(int a, int b) {
-        throw new UnsupportedOperationException();
+
+        return (int) Math.pow(a,b);
+        //throw new UnsupportedOperationException();
     }
 }
