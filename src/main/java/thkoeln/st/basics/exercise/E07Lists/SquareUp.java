@@ -13,6 +13,21 @@ public class SquareUp {
      * Source: https://codingbat.com/prob/p155405
      */
     public static ArrayList<Integer> squareUp(int n) {
-        throw new UnsupportedOperationException();
+        ArrayList<Integer> result = new ArrayList<>();
+
+        for (int i = 1; i <= n; i++) {
+            for (int j = n; j > 0; j--) {
+                if (j <= i) {
+                    result.add(j);
+                } else {
+                    result.add(0);
+                }
+            }
+        }
+
+        return result;
+
+
+        //throw new UnsupportedOperationException();
     }
 }

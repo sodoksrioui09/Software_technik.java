@@ -13,7 +13,20 @@ public class CanBalance {
      * Source: https://codingbat.com/prob/p158767
      */
     public static boolean canBalance(List<Integer> numbers) {
-        throw new UnsupportedOperationException();
+        int sum=0;
+        int Total=0;
+        for (int number:numbers){
+            Total+=number;
+        }
+
+        for (int num:numbers){
+            sum+=num;
+            if (sum==Total-sum){
+                return true;
+            }
+        }
+        return false;
+        //throw new UnsupportedOperationException();
     }
 
 }

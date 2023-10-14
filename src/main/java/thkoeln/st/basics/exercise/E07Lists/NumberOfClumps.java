@@ -1,6 +1,7 @@
 package thkoeln.st.basics.exercise.E07Lists;
 
 import java.util.List;
+import java.util.Objects;
 
 public class NumberOfClumps {
     /**
@@ -13,6 +14,24 @@ public class NumberOfClumps {
      * Source: https://codingbat.com/prob/p193817
      */
     public static int numberOfClumps(List<Integer> numbers) {
-        throw new UnsupportedOperationException();
+        int Count = 0;
+        boolean inClump = false;
+
+        for (int i = 1; i < numbers.size(); i++) {
+            if ((numbers.get(i)== numbers.get(i -1 ))) {
+                if (!inClump) {
+                    inClump = true;
+                    Count++;
+                }
+            } else {
+                inClump = false;
+            }
+        }
+
+        return Count;
+
+
+
+        //throw new UnsupportedOperationException();
     }
 }
