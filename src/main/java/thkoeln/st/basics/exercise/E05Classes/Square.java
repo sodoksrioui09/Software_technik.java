@@ -10,5 +10,18 @@ public class Square {
      * Three public methods: getWidth(), getColor() and getArea(), which return the width, the color and area of this instance, respectively.
      *
      */
+    private double width=1.0;
+    private String color ="red";
+
+    public Square(){}
+    public Square(double w,String c){
+       width =w;
+        color=c;
+    }
+    public double getWidth(){return width;}
+    public String getColor(){return color;}
+    public double getArea(){return width*width;}
+
+
 }
 

@@ -8,6 +8,11 @@ public class ContainsValue {
      * Source: https://www.w3resource.com/java-exercises/array/java-array-exercise-5.php
      */
     public static boolean containsValue(int[] arr, int item) {
-        throw new UnsupportedOperationException();
+        for (int i = 0; i < arr.length ; i++) {
+            if (arr[i]==item)return true;
+        }
+        return false;
+
+        //throw new UnsupportedOperationException();
     }
 }
